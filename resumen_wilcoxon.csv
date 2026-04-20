@@ -1,0 +1,26 @@
+Función,Dimensión,P-Valor,Significancia
+Sphere,2,1.3354e-11,PSO (+)
+Sphere,5,1.3354e-11,PSO (+)
+Sphere,10,1.3354e-11,PSO (+)
+Sphere,30,1.3354e-11,PSO (+)
+Sphere,50,2.8530e-06,PSO (+)
+Zakharov,2,4.5928e-06,PSO (+)
+Zakharov,5,1.3354e-11,PSO (+)
+Zakharov,10,8.1795e-11,PSO (+)
+Zakharov,30,6.2124e-02,≈
+Zakharov,50,6.9003e-09,AG (+)
+Rosenbrock,2,6.4164e-06,PSO (+)
+Rosenbrock,5,1.6214e-11,PSO (+)
+Rosenbrock,10,1.0406e-09,PSO (+)
+Rosenbrock,30,5.1269e-01,≈
+Rosenbrock,50,3.0484e-04,AG (+)
+Schwefel,2,4.1916e-02,PSO (+)
+Schwefel,5,7.7252e-02,≈
+Schwefel,10,3.9897e-04,PSO (+)
+Schwefel,30,1.0165e-05,PSO (+)
+Schwefel,50,1.7879e-01,≈
+Michalewicz,2,1.3354e-11,PSO (+)
+Michalewicz,5,5.2873e-08,PSO (+)
+Michalewicz,10,8.4663e-08,PSO (+)
+Michalewicz,30,1.3414e-08,PSO (+)
+Michalewicz,50,9.8585e-11,PSO (+)
